@@ -24,7 +24,7 @@ export default function DonationCollectionHero() {
           </h1>
 
           <p className="mt-4 max-w-xl text-sm font-normal leading-relaxed text-slate-300 md:text-base">
-            Donated essentials can help children participate in learning, support young people in their daily lives and ease the pressures faced by families. If you have items to give, CYAFSF can help connect your contribution with those who need it.
+            At the Canadian Youth and Family Support Foundation (CYAFSF), donated essentials can help children participate in learning, support young people in their daily lives and ease the pressures faced by families.
           </p>
 
           <a href="#request-pickup" className="btn btn-primary mt-8">
