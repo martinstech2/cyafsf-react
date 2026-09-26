@@ -169,6 +169,15 @@ export default function SiteFooter() {
 
             <li>
               <Link
+                to="/donation-collection"
+                className="hover:text-white hover:underline transition-colors"
+              >
+                Donation Collection
+              </Link>
+            </li>
+
+            <li>
+              <Link
                 to="/get-involved"
                 className="hover:text-white hover:underline transition-colors"
               >

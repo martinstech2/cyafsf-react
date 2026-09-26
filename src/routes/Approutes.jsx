@@ -10,6 +10,7 @@ const FamilySupport = lazy(() => import('../pages/FamilySupport'));
 const Events = lazy(() => import('../pages/Events'));
 const Resources = lazy(() => import('../pages/Resources'));
 const GetInvolved = lazy(() => import('../pages/GetInvolved'));
+const DonationCollection = lazy(() => import('../pages/DonationCollection'));
 const News = lazy(() => import('../pages/News'));
 const Contact = lazy(() => import('../pages/Contact'));
 const Donate = lazy(() => import('../pages/Donate'));
@@ -42,6 +43,7 @@ export default function AppRoutes() {
         <Route path="/events" element={<Events />} />
         <Route path="/resources" element={<Resources />} />
         <Route path="/get-involved" element={<GetInvolved />} />
+        <Route path="/donation-collection" element={<DonationCollection />} />
         <Route path="/news" element={<News />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/donate" element={<Donate />} />
