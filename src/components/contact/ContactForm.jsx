@@ -7,6 +7,8 @@ import {
   ChevronDown
 } from 'lucide-react';
 import { FaFacebookF, FaTwitter, FaInstagram } from 'react-icons/fa';
+import { sendFormEmail, uniqueFormRef } from '../../lib/formSubmit.js';
+
 const ContactForm = () => {
   const [formData, setFormData] = useState({
     name: '',
@@ -56,10 +58,24 @@ const ContactForm = () => {
     }
 
     setIsSubmitting(true);
+    setErrors({});
+
+    const subjectLabel =
+      subjects.find((item) => item.value === formData.subject)?.label ?? formData.subject;
 
     try {
-      // Simulate submission or send email
-      await new Promise(res => setTimeout(res, 1000));
+      await sendFormEmail({
+        subject: uniqueFormRef(`CYAFSF Contact — ${subjectLabel} — ${formData.name.trim()}`),
+        replyTo: formData.email.trim(),
+        fields: {
+          form: 'Contact',
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          phone: formData.phone.trim() || 'Not provided',
+          subject: subjectLabel,
+          message: formData.message.trim(),
+        },
+      });
       setSubmitted(true);
       setFormData({
         name: '',
@@ -71,7 +87,7 @@ const ContactForm = () => {
       setTimeout(() => {
         setSubmitted(false);
       }, 5000);
-    } catch (err) {
+    } catch {
       setErrors({ form: 'Failed to send message. Please try again.' });
     } finally {
       setIsSubmitting(false);
@@ -220,6 +236,12 @@ const ContactForm = () => {
                     <span>{isSubmitting ? 'Sending...' : 'Send Message'}</span>
                   </motion.button>
                 </div>
+
+                {errors.form && (
+                  <p className="text-sm font-medium text-coral" role="alert">
+                    {errors.form}
+                  </p>
+                )}
 
                 <AnimatePresence>
                   {submitted && (
