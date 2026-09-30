@@ -1,8 +1,6 @@
 // frontend/src/components/about/AboutServiceArea.jsx
 
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
-import { FaArrowRight } from 'react-icons/fa';
 import SectionTitle from '../shared/SectionTitle.jsx';
 
 export default function AboutServiceArea() {
@@ -42,16 +40,6 @@ export default function AboutServiceArea() {
               <p>
                 Program availability may vary by location. Contact our team to learn about current services and support in your area.
               </p>
-            </div>
-
-            <div className="mt-6">
-              <Link 
-                to="/contact" 
-                className="inline-flex items-center gap-2 text-teal font-semibold text-sm md:text-base hover:text-teal-dark transition-colors group"
-              >
-                <span>Contact us about services</span>
-                <FaArrowRight className="text-xs group-hover:translate-x-1 transition-transform duration-200" />
-              </Link>
             </div>
           </motion.div>
 

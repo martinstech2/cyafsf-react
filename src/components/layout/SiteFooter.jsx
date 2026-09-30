@@ -194,15 +194,6 @@ export default function SiteFooter() {
               </Link>
             </li>
 
-            <li>
-              <Link
-                to="/donate"
-                className="hover:text-white hover:underline transition-colors"
-              >
-                Donate
-              </Link>
-            </li>
-
           </ul>
         </nav>
 

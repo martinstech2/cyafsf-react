@@ -1,8 +1,7 @@
 // src/components/resources/ResourcesVideoLibrary.jsx
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Video, ArrowRight } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { Video } from 'lucide-react';
 
 const ResourcesVideoLibrary = () => {
   const videosData = [
@@ -46,16 +45,6 @@ const ResourcesVideoLibrary = () => {
               <p className="text-slate-600 text-xs sm:text-sm leading-relaxed max-w-sm">
                 Expert talks, workshops, and helpful sessions on mental wellness, parenting, youth development, and more.
               </p>
-
-              <div className="pt-2">
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center gap-2 bg-[#0d9488] hover:bg-[#0f766e] text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-xl transition-all shadow-sm shadow-[#0d9488]/30 group"
-                >
-                  <span>View All Videos</span>
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
-              </div>
             </div>
 
             {/* Right 4 Video Cards with Coming Soon Placeholders */}

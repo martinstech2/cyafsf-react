@@ -5,6 +5,13 @@ export const NAV_ITEMS = [
   { to: '/about-us', label: 'About us' },
   { to: '/our-programs', label: 'Our programs' },
   { to: '/family-support', label: 'Family Support' },
-  { to: '/resources', label: 'Resources' },
+  { 
+    to: '/resources', 
+    label: 'Resources',
+    dropdown: [
+      { to: '/resources', label: 'All Resources' },
+      { to: '/news', label: 'News & Stories' }
+    ]
+  },
   { to: '/get-involved', label: 'Get Involved' },
 ];

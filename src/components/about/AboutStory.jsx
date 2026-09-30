@@ -1,8 +1,6 @@
 // frontend/src/components/about/AboutStory.jsx
 
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
-import { FaArrowRight } from 'react-icons/fa';
 import SectionTitle from '../shared/SectionTitle.jsx';
 
 export default function AboutStory() {
@@ -34,16 +32,6 @@ export default function AboutStory() {
               <p>
                 As the foundation grows, we remain focused on accessible support, responsible partnerships, and lasting opportunities for youth and families.
               </p>
-            </div>
-
-            <div className="mt-6">
-              <Link 
-                to="/get-involved" 
-                className="inline-flex items-center gap-2 text-teal font-semibold text-sm md:text-base hover:text-teal-dark transition-colors group"
-              >
-                <span>Join our mission</span>
-                <FaArrowRight className="text-xs group-hover:translate-x-1 transition-transform duration-200" />
-              </Link>
             </div>
           </motion.div>
 

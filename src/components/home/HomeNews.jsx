@@ -87,19 +87,19 @@ export default function HomeNews() {
               key={item.id}
               variant="default"
               delay={index * 0.2}
-              className="bg-white rounded-2xl overflow-hidden shadow-md border border-cream-dark/20 hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
+              className="bg-white rounded-2xl overflow-hidden shadow-md border border-cream-dark/20 transition-all duration-300"
             >
-              <Link to={item.link} className="block group">
+              <div>
                 <CardImage src={item.image} alt={item.title} />
                 <div className="p-6">
-                  <h3 className="font-bold text-navy mb-2 group-hover:text-teal transition-colors">
+                  <h3 className="font-bold text-navy mb-2">
                     {item.title}
                   </h3>
                   <p className="text-sm text-ink/70 leading-relaxed">
                     {item.summary}
                   </p>
                 </div>
-              </Link>
+              </div>
             </AnimatedCard>
           ))}
         </motion.div>

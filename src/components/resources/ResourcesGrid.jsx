@@ -1,8 +1,7 @@
 // src/components/resources/ResourcesGrid.jsx
 import React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 import ImagePlaceholder from '../shared/ImagePlaceholder';
 
 const ResourcesGrid = ({ filteredResources = [] }) => {
@@ -93,15 +92,11 @@ const ResourcesGrid = ({ filteredResources = [] }) => {
                           </span>
                         </div>
 
-                        {/* Line 2: Access Resource Link */}
+                        {/* Line 2: Plain text Coming Soon */}
                         <div>
-                          <Link
-                            to="/contact"
-                            className="inline-flex items-center gap-1 text-[#0d9488] font-bold text-[11px] sm:text-xs hover:text-[#0f766e] transition-colors"
-                          >
-                            <span>coming soon</span>
-                            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 transition-transform" />
-                          </Link>
+                          <span className="text-[#0d9488] font-bold text-[11px] sm:text-xs">
+                            Coming Soon
+                          </span>
                         </div>
                       </div>
                     </div>

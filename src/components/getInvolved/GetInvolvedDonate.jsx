@@ -1,8 +1,7 @@
-// src/components/getInvolved/GetInvolvedDonate.jsx
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
-import { Heart, ShieldCheck, ArrowRight } from 'lucide-react';
+import { Heart, ArrowRight } from 'lucide-react';
 
 const GetInvolvedDonate = () => {
   const topCards = [
@@ -154,17 +153,6 @@ const GetInvolvedDonate = () => {
               </div>
               <span>Make A Difference Today</span>
               <ArrowRight className="w-5 h-5" />
-            </motion.button>
-          </Link>
-
-          <Link to="/donate">
-            <motion.button
-              whileHover={{ scale: 1.03 }}
-              whileTap={{ scale: 0.97 }}
-              className="bg-white hover:bg-slate-50 border border-slate-300 text-[#082330] font-bold rounded-full px-8 py-3.5 flex items-center gap-3 shadow-sm transition-all text-base"
-            >
-              <span>Donate Now</span>
-              <ArrowRight className="w-5 h-5 text-[#082330]" />
             </motion.button>
           </Link>
         </div>

@@ -101,14 +101,14 @@ const DonateHero = () => {
               </div>
             </motion.div>
 
-            {/* CTA Button - Redirecting to /contact */}
+            {/* CTA Button - Redirecting to /donation-collection */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.6, duration: 0.6 }}
               className="mt-8"
             >
-              <Link to="/contact">
+              <Link to="/donation-collection">
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}

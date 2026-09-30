@@ -1,8 +1,5 @@
 // frontend/src/components/sections/Hero.jsx
 
-import { Link } from 'react-router-dom';
-import { FaArrowRight } from 'react-icons/fa';
-
 export default function Hero() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-navy to-navy-deep text-white py-20 md:py-28">
@@ -37,20 +34,6 @@ export default function Hero() {
             CYAFSF connects young people and families with practical support, 
             learning opportunities and community relationships that help them thrive.
           </p>
-          <div className="flex flex-wrap gap-4">
-            <Link 
-              to="/our-programs" 
-              className="inline-flex items-center gap-2 px-8 py-3.5 bg-coral text-white font-semibold rounded-lg hover:bg-coral/90 transition-colors shadow-lg hover:shadow-xl"
-            >
-              Find Support
-            </Link>
-            <Link 
-              to="/our-programs" 
-              className="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-white/40 text-white font-semibold rounded-lg hover:bg-white/10 transition-colors"
-            >
-              Explore Programs <FaArrowRight className="text-sm" />
-            </Link>
-          </div>
         </div>
       
       </div>
