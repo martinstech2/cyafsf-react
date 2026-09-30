@@ -94,12 +94,7 @@ export default function HomePrograms() {
               <CardImage src={program.image} alt={program.title} />
               <div className="p-6">
                 <h3 className="text-xl font-bold text-navy mb-2">{program.title}</h3>
-                <p className="text-ink/70 text-sm mb-4 leading-relaxed">{program.description}</p>
-                <motion.div whileHover={{ x: 5 }}>
-                  <Link to={program.link} className="text-teal font-semibold text-sm hover:text-teal/80 inline-flex items-center gap-1">
-                    Learn More <FaArrowRight className="text-xs" />
-                  </Link>
-                </motion.div>
+                <p className="text-ink/70 text-sm leading-relaxed">{program.description}</p>
               </div>
             </AnimatedCard>
           ))}

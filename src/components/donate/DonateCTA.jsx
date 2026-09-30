@@ -3,7 +3,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { 
-  ArrowRight, Heart, Hand, Users, 
+  Heart, Hand, Users, 
   MessageCircle, Gift, Sparkles,
   Calendar, Star, Award, ChevronRight,
   Phone, Mail, Clock, MapPin, Shield
@@ -67,21 +67,8 @@ const DonateCTA = () => {
               families, and communities across Canada.
             </p>
 
-            {/* Donation Options */}
+            {/* Action Buttons */}
             <div className="flex flex-wrap gap-4 mt-8">
-              <Link to="/contact">
-                <motion.button
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="inline-flex items-center gap-2 px-8 py-4 bg-gold text-navy font-bold 
-                             rounded-lg hover:bg-gold/90 transition-all duration-300 shadow-lg shadow-gold/30
-                             text-lg"
-                >
-                  <Heart className="w-6 h-6" />
-                  Donate Now
-                  <ArrowRight className="w-5 h-5" />
-                </motion.button>
-              </Link>
               <Link to="/contact">
                 <motion.button
                   whileHover={{ scale: 1.05 }}
@@ -198,7 +185,7 @@ const DonateCTA = () => {
                 </div>
               </div>
 
-              <Link to="/contact">
+              <Link to="/donation-collection">
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}

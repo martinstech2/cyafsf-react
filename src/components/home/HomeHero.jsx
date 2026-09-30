@@ -1,8 +1,6 @@
 // frontend/src/components/home/HomeHero.jsx
 
 import { motion } from 'framer-motion';
-import { Link } from 'react-router-dom';
-import { FaArrowRight } from 'react-icons/fa';
 
 export default function HomeHero() {
   const containerVariants = {
@@ -71,43 +69,11 @@ export default function HomeHero() {
           
           <motion.p 
             variants={itemVariants}
-            className="text-white text-base md:text-lg max-w-[46ch] mb-8 leading-relaxed drop-shadow-md"
+            className="text-white text-base md:text-lg max-w-[46ch] leading-relaxed drop-shadow-md"
           >
             CYAFSF connects young people and families with practical resources, 
             skill-building programs, mental wellness education, and supportive community networks.
           </motion.p>
-          
-          <motion.div 
-            variants={itemVariants}
-            className="flex flex-wrap gap-4"
-          >
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Link 
-                to="/family-support" 
-                className="inline-flex items-center gap-2 px-8 py-3.5 bg-coral text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all"
-              >
-                Find Support
-              </Link>
-            </motion.div>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Link 
-                to="/our-programs" 
-                className="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-white/40 text-white font-semibold rounded-lg hover:bg-white/10 transition-all"
-              >
-                Explore Programs 
-                <motion.span
-                  animate={{ x: [0, 5, 0] }}
-                  transition={{
-                    duration: 1.5,
-                    repeat: Infinity,
-                    ease: 'easeInOut'
-                  }}
-                >
-                  <FaArrowRight className="text-sm" />
-                </motion.span>
-              </Link>
-            </motion.div>
-          </motion.div>
         </div>
       </div>
     </motion.section>
