@@ -172,7 +172,7 @@ export default function SiteFooter() {
                 to="/donation-collection"
                 className="hover:text-white hover:underline transition-colors"
               >
-                Donation Collection
+                Donate Now
               </Link>
             </li>
 
