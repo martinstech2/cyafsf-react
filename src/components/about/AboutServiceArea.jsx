@@ -12,6 +12,10 @@ export default function AboutServiceArea() {
     {
       title: 'Calgary Branch',
       address: '100, 717 7 Avenue SW, Calgary, AB T2P 0Z3'
+    },
+    {
+      title: 'Regina Branch',
+      address: '1835 Albert St., Regina, SK S4P 2S9'
     }
   ];
 

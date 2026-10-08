@@ -253,6 +253,50 @@ const ContactInfo = () => {
                 </div>
               </motion.div>
 
+              {/* Regina Branch */}
+              <motion.div
+                whileHover={{ x: 5 }}
+                className="
+                  flex
+                  items-start
+                  gap-4
+                  p-4
+                  bg-white
+                  rounded-xl
+                  shadow-sm
+                  hover:shadow-md
+                  transition-all
+                  duration-300
+                "
+              >
+                <div
+                  className="
+                    w-12
+                    h-12
+                    bg-teal/10
+                    rounded-xl
+                    flex
+                    items-center
+                    justify-center
+                    flex-shrink-0
+                  "
+                >
+                  <MapPin className="w-6 h-6 text-teal" />
+                </div>
+
+                <div>
+                  <p className="text-sm font-medium text-navy">
+                    Regina Branch
+                  </p>
+
+                  <p className="text-sm text-ink/60">
+                    1835 Albert St.
+                    <br />
+                    Regina, SK S4P 2S9
+                  </p>
+                </div>
+              </motion.div>
+
               {/* Hours */}
               <motion.div
                 whileHover={{ x: 5 }}

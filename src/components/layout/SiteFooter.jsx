@@ -239,6 +239,22 @@ export default function SiteFooter() {
             </li>
 
 
+            {/* Regina Branch */}
+            <li className="flex items-start gap-3">
+              <MapPin className="w-4 h-4 text-teal mt-0.5 flex-shrink-0" />
+
+              <span className="text-[#AFC3C7]">
+                <span className="text-white font-medium">
+                  Regina Branch
+                </span>
+                <br />
+                1835 Albert St.,
+                <br />
+                Regina, SK S4P 2S9
+              </span>
+            </li>
+
+
             {/* Phone */}
             <li className="flex items-center gap-3">
 
