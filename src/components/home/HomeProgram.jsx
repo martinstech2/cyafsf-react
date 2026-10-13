@@ -106,6 +106,6 @@ export default function HomePrograms() {
           </Link>
         </div>
       </div>
-    Required change: Remove "Donate Now". Keep "Make a Donation" and redirect it to the Collections page. Keep Contact Us unchanged.</section>
+    </section>
   );
 }
