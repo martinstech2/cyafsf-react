@@ -40,21 +40,17 @@ export default function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 bg-white shadow-sm">
-      {/* Top Bar - Foundation Title */}
-      <div className="bg-[#071923] text-white py-1.5 text-xs font-medium border-b border-white/10">
-        <div className="container flex items-center justify-center text-center">
-          <span>Canadian Youth and Family Support Foundation</span>
-        </div>
-      </div>
-
       {/* Main Header */}
-      <div className="container flex items-center justify-between gap-4 py-3">
-        {/* Logo - Bigger Size */}
-        <Link to="/" className="flex items-center flex-shrink-0">
+      <div className="container flex items-center justify-between gap-4 py-2">
+        {/* Logo - cropped to hide the transparent padding baked into logo.png */}
+        <Link
+          to="/"
+          className="flex items-center flex-shrink-0 overflow-hidden aspect-[707/180] w-36 sm:w-40 md:w-44 lg:w-48 xl:w-52"
+        >
           <img
             src={logo}
             alt="CYAFSF Logo"
-            className="w-36 sm:w-40 md:w-44 lg:w-48 xl:w-52 h-auto object-contain"
+            className="w-full h-auto"
           />
         </Link>
 
