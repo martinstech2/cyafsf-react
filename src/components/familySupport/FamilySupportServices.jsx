@@ -68,28 +68,16 @@ const whoWeHelpItems = [
   'Children and youth in need of guidance and support',
 ];
 
-const collageImages = [
-  {
-    src: '/family/cyafsf_family_support_image_2.webp',
-    alt: 'Mother hugging her young daughter',
-    className: 'col-span-1 row-span-1',
+const whoWeHelpImages = {
+  left: {
+    src: '/images/06_Family_Support_Housing_Protest_Approved.webp',
+    alt: 'Family members on brownstone steps holding a Cancel Rent sign',
   },
-  {
-    src: '/family/cyafsf_family_support_image_3.webp',
-    alt: 'Diverse group of adults collaborating at a table',
-    className: 'col-span-1 row-span-1',
+  right: {
+    src: '/images/05_Family_Support_Who_We_Help_Right.webp',
+    alt: 'Mother and daughter speaking with a support counsellor',
   },
-  {
-    src: '/family/cyafsf_family_support_image_4.webp',
-    alt: 'Two women having a supportive conversation on a sofa',
-    className: 'col-span-1 row-span-1',
-  },
-  {
-    src: '/family/cyafsf_family_support_image_5.webp',
-    alt: 'Couple walking together with arms around each other in a park',
-    className: 'col-span-1 row-span-1',
-  },
-];
+};
 
 export default function FamilySupportServices() {
   return (
@@ -127,12 +115,28 @@ export default function FamilySupportServices() {
 
       <section className="py-16 md:py-20 bg-[#E8EEF2]">
         <div className="container">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <div className="grid grid-cols-2 lg:grid-cols-[1fr_1.15fr_1fr] gap-4 md:gap-6 lg:gap-10 items-center">
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
+              className="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-sm"
+            >
+              <img
+                src={whoWeHelpImages.left.src}
+                alt={whoWeHelpImages.left.alt}
+                className="w-full aspect-square object-cover object-[60%_center]"
+                loading="lazy"
+              />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6 }}
+              viewport={{ once: true }}
+              className="col-span-2 lg:col-span-1 order-1 lg:order-2 mb-4 lg:mb-0"
             >
               <SectionTitle
                 title="Who We "
@@ -165,31 +169,14 @@ export default function FamilySupportServices() {
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6 }}
               viewport={{ once: true }}
-              className="relative"
+              className="order-3 rounded-2xl overflow-hidden shadow-sm"
             >
-              <div
-                className="absolute -top-4 -right-4 w-24 h-24 opacity-30 pointer-events-none hidden md:block"
-                style={{
-                  backgroundImage:
-                    'radial-gradient(circle, #9CA3AF 1.5px, transparent 1.5px)',
-                  backgroundSize: '12px 12px',
-                }}
+              <img
+                src={whoWeHelpImages.right.src}
+                alt={whoWeHelpImages.right.alt}
+                className="w-full aspect-square object-cover object-center"
+                loading="lazy"
               />
-              <div className="grid grid-cols-2 gap-3 md:gap-4">
-                {collageImages.map((image) => (
-                  <div
-                    key={image.src}
-                    className={`rounded-2xl overflow-hidden ${image.className}`}
-                  >
-                    <img
-                      src={image.src}
-                      alt={image.alt}
-                      className="w-full h-full object-cover aspect-[4/3]"
-                      loading="lazy"
-                    />
-                  </div>
-                ))}
-              </div>
             </motion.div>
           </div>
         </div>

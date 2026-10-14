@@ -3,16 +3,41 @@ import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { Heart, ArrowRight } from 'lucide-react';
 
+// Shared card: image spans the card width in a 4:3 box so every image in a row shares one
+// height; photos with a different ratio are trimmed at the edges set by `position`.
+const DonateCard = ({ card, position = 'object-center' }) => (
+  <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100/80 flex flex-col h-full">
+    <img
+      src={card.image}
+      alt={card.title}
+      className={`block w-full aspect-[4/3] object-cover ${position} shrink-0`}
+    />
+    <div className="p-5 flex flex-col items-center justify-center text-center flex-grow">
+      <h4 className="font-extrabold text-[#082330] text-base leading-tight">
+        {card.title}
+      </h4>
+      {card.price && (
+        <p className="text-[#E5A01A] font-extrabold text-sm mt-1">
+          {card.price}
+        </p>
+      )}
+      <p className="text-slate-500 text-xs mt-2 leading-relaxed">
+        {card.description}
+      </p>
+    </div>
+  </div>
+);
+
 const GetInvolvedDonate = () => {
   const topCards = [
     {
-      image: '/getinvolved/04_community_supporter.webp',
+      image: '/images/01_Donate_Community_Supporter.webp',
       title: 'Community Supporter',
       price: '$25/month',
       description: 'Helps provide essential program resources',
     },
     {
-      image: '/getinvolved/05_youth_champion.webp',
+      image: '/images/02_Donate_Youth_Champion.webp',
       title: 'Youth Champion',
       price: '$50/month',
       description: 'Supports youth programs and mentorship',
@@ -27,7 +52,7 @@ const GetInvolvedDonate = () => {
 
   const bottomCards = [
     {
-      image: '/getinvolved/07_sponsor_youth_program.webp',
+      image: '/images/04_Donate_Sponsor_A_Youth_Program.webp',
       title: 'Sponsor A Youth Program',
       description: 'Help fund youth programs and activities',
     },
@@ -37,7 +62,7 @@ const GetInvolvedDonate = () => {
       description: 'Provide resources and support for families in need',
     },
     {
-      image: '/getinvolved/09_community_partnership_fund.webp',
+      image: '/images/03_Donate_Community_Partnership_Fund.webp',
       title: 'Community Partnership Fund',
       description: 'Support community-wide programs and initiatives',
     },
@@ -86,57 +111,16 @@ const GetInvolvedDonate = () => {
           {/* Right 3 Vertical Cards Grid */}
           <div className="lg:col-span-8 grid grid-cols-1 sm:grid-cols-3 gap-5">
             {topCards.map((card, idx) => (
-              <div 
-                key={idx}
-                className="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100/80 flex flex-col h-full"
-              >
-                <div className="h-40 w-full overflow-hidden">
-                  <img 
-                    src={card.image} 
-                    alt={card.title} 
-                    className="w-full h-full object-cover object-top"
-                  />
-                </div>
-                <div className="p-5 flex flex-col items-center text-center flex-grow">
-                  <h4 className="font-extrabold text-[#082330] text-base">
-                    {card.title}
-                  </h4>
-                  <p className="text-[#E5A01A] font-extrabold text-sm mt-1">
-                    {card.price}
-                  </p>
-                  <p className="text-slate-500 text-xs mt-2 leading-relaxed">
-                    {card.description}
-                  </p>
-                </div>
-              </div>
+              <DonateCard key={idx} card={card} />
             ))}
           </div>
 
         </div>
 
         {/* Bottom Row: 3 Program Sponsor Cards */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-6">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 mt-6">
           {bottomCards.map((card, idx) => (
-            <div 
-              key={idx}
-              className="bg-white rounded-3xl overflow-hidden shadow-sm border border-slate-100/80 flex flex-col h-full"
-            >
-              <div className="h-48 w-full overflow-hidden">
-                <img 
-                  src={card.image} 
-                  alt={card.title} 
-                  className="w-full h-full object-cover object-top"
-                />
-              </div>
-              <div className="p-6 flex flex-col items-center text-center flex-grow">
-                <h4 className="font-extrabold text-[#082330] text-lg leading-tight">
-                  {card.title}
-                </h4>
-                <p className="text-slate-500 text-sm mt-2 leading-relaxed max-w-xs">
-                  {card.description}
-                </p>
-              </div>
-            </div>
+            <DonateCard key={idx} card={card} position="object-top" />
           ))}
         </div>
 
@@ -168,4 +152,4 @@ const GetInvolvedDonate = () => {
   );
 };
 
-export default GetInvolvedDonate;
+export default GetInvolvedDonate;
