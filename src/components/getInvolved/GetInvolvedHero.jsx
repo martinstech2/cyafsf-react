@@ -8,9 +8,9 @@ const GetInvolvedHero = () => {
       {/* Right Side Image - Placed strictly on the right half with NO overlay on the image */}
       <div className="absolute inset-y-0 right-0 w-full lg:w-1/2 z-0">
         <img
-          src="/getinvolved/01_get_involved_hero.webp"
-          alt="Volunteers packing care packages"
-          className="w-full h-full object-cover object-center"
+          src="/images/09_Get_Involved_Hero_Approved.webp"
+          alt="CYAFSF volunteers in blue shirts cheering together outdoors"
+          className="w-full h-full object-cover object-[center_35%]"
         />
         {/* Soft edge seam transition at left border of image only */}
         <div className="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-[#062831] to-transparent hidden lg:block" />
