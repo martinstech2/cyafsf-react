@@ -70,8 +70,8 @@ const whoWeHelpItems = [
 
 const whoWeHelpImages = {
   left: {
-    src: '/images/06_Family_Support_Housing_Protest_Approved.webp',
-    alt: 'Family members on brownstone steps holding a Cancel Rent sign',
+    src: '/leftupdated.jpeg',
+    alt: 'Families with children on brownstone steps holding a Cancel Rent sign',
   },
   right: {
     src: '/images/05_Family_Support_Who_We_Help_Right.webp',
