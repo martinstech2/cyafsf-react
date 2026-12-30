@@ -75,7 +75,7 @@ const programs = [
   {
     id: 'computer-education-&-digital-skills',
     title: 'Computer Education & Digital Skills',
-    image: '/programs/community-support-network.webp',
+    image: 'https://thumbs.dreamstime.com/b/academic-knowledge-learning-literacy-graphic-concept-79505191.jpg',
     description: 'Help youth develop practical computer skills for education, employment and everyday life:',
     bullets: [
       'Computer literacy workshops',
