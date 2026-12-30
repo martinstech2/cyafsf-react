@@ -71,6 +71,18 @@ const programs = [
     description:
       'Providing information and connections to appropriate professional and community resources.',
     bullets: []
+  },
+  {
+    id: 'computer-education-&-digital-skills',
+    title: 'Computer Education & Digital Skills',
+    image: '/programs/community-support-network.webp',
+    description: 'Help youth develop practical computer skills for education, employment and everyday life:',
+    bullets: [
+      'Computer literacy workshops',
+      'Microsoft Office training',
+      'Digital communication and online safety',
+      'Workplace technology and career readiness'
+    ]
   }
 ];
 
